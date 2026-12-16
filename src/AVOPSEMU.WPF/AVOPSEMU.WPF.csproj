@@ -1,0 +1,2 @@
+<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>WinExe</OutputType><TieredCompilation>false</TieredCompilation><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF><EnableWindowsTargeting>true</EnableWindowsTargeting></PropertyGroup>
+<ItemGroup><ProjectReference Include="../AVOPSEMU.Core/AVOPSEMU.Core.csproj"/></ItemGroup></Project>

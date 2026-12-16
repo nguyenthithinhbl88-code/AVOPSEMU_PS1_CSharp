@@ -1,0 +1,33 @@
+# Build outputs
+**/bin/
+**/obj/
+build/
+dist/
+.vs/
+
+# BIOS and game images
+*.bin
+*.cue
+*.iso
+*.chd
+*.img
+*.rom
+*.elf
+
+# Generated files
+*.ppm
+*.wav
+*.zip
+*.log
+*.pdb
+*.cache
+*.tmp
+*.dmp
+*.bak
+*.old
+*.user
+*.suo
+
+# IDE
+.idea/
+.vscode/
